@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retornos da Educação no Brasil</title>
+<meta name="description" content="Página interativa para aulas de Economia da Educação: equação de Mincer, decisão de estudar, sinalização, viés de habilidade omitida e dados do Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Mesmo reset que o Artifact aplica ao publicar */
+  :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { margin: 0; }
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Retornos da <span>Educação</span></a>
+    <nav class="nav" id="nav" aria-label="Módulos">
+      <a href="#inicio">Início</a><a href="#mincer">Mincer</a><a href="#becker">Becker</a><a href="#spence">Spence</a><a href="#vies">Viés</a><a href="#brasil">Brasil</a><a href="#referencias">Referências</a>
+    </nav>
+    <button class="btn btn-ghost" id="aula-btn" type="button" aria-pressed="false">Modo aula</button>
+  </div>
+</header>
+<main id="app">
+  <noscript><p class="banner">Esta página precisa de JavaScript para mostrar os gráficos e os controles.</p></noscript>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Página de apoio ao projeto "Quanto vale um ano a mais de estudo no Brasil? Retornos da educação e o problema da habilidade omitida", disciplina Economia da Educação.</p>
+    <p>Parâmetros marcados como valor ilustrativo são exemplos para mostrar o mecanismo de cada modelo. Dados reais aparecem com a fonte; referências completas em Referências.</p>
+  </div>
+</footer>
+<!-- Cópias locais das bibliotecas (funciona sem internet); se faltarem, usa o CDN. -->
+<script src="vendor/d3.min.js"></script>
+<script>window.d3 || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"><\/script>');</script>
+<script src="vendor/katex.min.js"></script>
+<script>window.katex || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"><\/script>');</script>
+<script src="app.js"></script>
+</body>
+</html>
