@@ -16,7 +16,7 @@ Página interativa para aulas de Economia da Educação, ligada ao projeto de pe
 
 Abra `index.html` no navegador. As bibliotecas (D3 e KaTeX) estão em `vendor/`, então a página funciona sem internet; só as fontes tipográficas vêm do Google Fonts. O botão "Modo aula" aumenta letras e controles para o projetor.
 
-Instruções detalhadas para o professor estão em [LEIA-ME.md](LEIA-ME.md).
+Instruções detalhadas para a professora estão em [LEIA-ME.md](LEIA-ME.md).
 
 ## Arquivos
 
