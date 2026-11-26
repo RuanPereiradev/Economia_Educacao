@@ -1768,11 +1768,11 @@
       ['ASHENFELTER, O.; KRUEGER, A. B. Estimates of the economic returns to schooling from a new sample of twins. <strong>American Economic Review</strong>, v. 84, n. 5, p. 1157-1173, Dec. 1994.'],
       ['BARBOSA FILHO, F. de H.; PESSÔA, S. Retorno da educação no Brasil. <strong>Pesquisa e Planejamento Econômico</strong>, Rio de Janeiro, v. 38, n. 1, p. 97-126, abr. 2008. Disponível em: <a href="https://repositorio.ipea.gov.br/bitstream/11058/3667/1/PPE_v38_n01_Retorno.pdf" target="_blank" rel="noopener">https://repositorio.ipea.gov.br/bitstream/11058/3667/1/PPE_v38_n01_Retorno.pdf</a>.', 'Página final inferida do PDF.'],
       ['BECKER, G. S. <strong>Human capital</strong>: a theoretical and empirical analysis, with special reference to education. New York: National Bureau of Economic Research; Columbia University Press, 1964.'],
-      ['CARD, D. The causal effect of education on earnings. In: ASHENFELTER, O.; CARD, D. (ed.). <strong>Handbook of labor economics</strong>. Amsterdam: Elsevier, 1999. v. 3A, cap. 30, p. 1801-1863. DOI: 10.1016/S1573-4463(99)03011-4.', 'Volume "3A" e local de edição ainda não conferidos no original.'],
+      ['CARD, D. The causal effect of education on earnings. In: ASHENFELTER, O.; CARD, D. (ed.). <strong>Handbook of labor economics</strong>. Amsterdam: Elsevier, 1999. v. 3A, cap. 30, p. 1801-1863. DOI: 10.1016/S1573-4463(99)03011-4.'],
       ['CARD, D. Estimating the return to schooling: progress on some persistent econometric problems. <strong>Econometrica</strong>, v. 69, n. 5, p. 1127-1160, Sept. 2001. DOI: 10.1111/1468-0262.00237.'],
-      ['HECKMAN, J. J.; LOCHNER, L. J.; TODD, P. E. Earnings functions, rates of return and treatment effects: the Mincer equation and beyond. In: HANUSHEK, E. A.; WELCH, F. (ed.). <strong>Handbook of the economics of education</strong>. Amsterdam: Elsevier, 2006. v. 1, cap. 7, p. 307-458. DOI: 10.1016/S1574-0692(06)01007-5.', 'Local de edição ainda não conferido no original.'],
+      ['HECKMAN, J. J.; LOCHNER, L. J.; TODD, P. E. Earnings functions, rates of return and treatment effects: the Mincer equation and beyond. In: HANUSHEK, E. A.; WELCH, F. (ed.). <strong>Handbook of the economics of education</strong>. Amsterdam: Elsevier, 2006. v. 1, cap. 7, p. 307-458. DOI: 10.1016/S1574-0692(06)01007-5.'],
       ['IBGE. <strong>PNAD Contínua</strong>: Educação 2025. Rio de Janeiro: IBGE, 2026.', 'Divulgado em 19/06/2026. SIDRA, tabela 7135.'],
-      ['MINCER, J. <strong>Progress in human capital analyses of the distribution of earnings</strong>. [S. l.]: National Bureau of Economic Research, 1974. (NBER Working Paper, n. 53).', 'Local de publicação a conferir.'],
+      ['MINCER, J. <strong>Progress in human capital analyses of the distribution of earnings</strong>. New York: National Bureau of Economic Research, ago. 1974. (NBER Working Paper, n. 53).'],
       ['MONTENEGRO, C. E.; PATRINOS, H. A. <strong>Comparable estimates of returns to schooling around the world</strong>. Washington, DC: World Bank, 2014. (Policy Research Working Paper, n. 7020).'],
       ['OECD. <strong>Education at a Glance 2025</strong>: OECD indicators. Paris: OECD Publishing, 2025.'],
       ['OECD. <strong>Education at a Glance 2026</strong>: OECD indicators. Paris: OECD Publishing, 2026.'],
@@ -1789,7 +1789,7 @@
       <header class="mod-head">
         <p class="eyebrow">Fontes</p>
         <h1 tabindex="-1">Referências</h1>
-        <p class="lede">Referências em ABNT das fontes usadas nos módulos. Os números da página foram conferidos nos textos originais; itens ainda não conferidos estão indicados.</p>
+        <p class="lede">Referências em ABNT das fontes usadas nos módulos. Os números da página foram conferidos nos textos originais; as referências foram conferidas nos originais ou no Crossref.</p>
       </header>
       <ul class="refs">${R.map((r) => `<li>${r[0]}${r[1] ? `<span class="obs">${r[1]}</span>` : ''}</li>`).join('')}</ul>
       </div></div>`;
